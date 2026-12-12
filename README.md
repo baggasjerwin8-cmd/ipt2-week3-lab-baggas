@@ -1,8 +1,7 @@
 # IPT 2 Week 3 Lab: Mini User Directory from a Public API
 
 - **Name:** Jerwin Baggas
-- **Section:** [Your Section]
-
+- **Section:** 3B
 ## Part 3: Error & Edge Case Test Results
 
 | Test | How to do it | Result Shown on Page |
